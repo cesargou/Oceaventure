@@ -215,7 +215,6 @@ function PackageCard({ packageData, featured }: { packageData: PackageData; feat
         <span className="card-arrow"><ArrowUpRight size={19} /></span>
       </a>
       <div className="package-body">
-        <div className="package-meta"><span><Clock3 size={15} /> {packageData.duration}</span><span><Wind size={15} /> {packageData.level}</span></div>
         <h3>{packageData.name}</h3>
         <p>{packageData.shortDescription}</p>
         <div className="package-footer"><div><small>Desde</small><strong>{packageData.price.replace('Desde ', '')}</strong></div><a className="small-link" href={`#paquete/${packageData.id}`}>Ver detalles <ArrowRight size={16} /></a></div>
