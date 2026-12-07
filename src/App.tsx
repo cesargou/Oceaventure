@@ -51,8 +51,8 @@ function parseRoute(): Route {
 
 function whatsappLink(packageName?: string) {
   const message = packageName
-    ? `Hola Ocean Adventure, quiero reservar el paquete ${packageName}. ¿Podrían ayudarme con disponibilidad y horarios?`
-    : 'Hola Ocean Adventure, quiero conocer sus experiencias acuáticas en Cerro Azul.';
+    ? `HOLA OCEAN ADVENTURE! Me interesa adquirir su servicio de ${packageName}. ¿Me podrían brindar más información?`
+    : 'HOLA OCEAN ADVENTURE! quiero conocer sus experiencias acuáticas en Cerro Azul.';
   return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 }
 
